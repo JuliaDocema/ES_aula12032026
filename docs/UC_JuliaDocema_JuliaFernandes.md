@@ -15,7 +15,7 @@ Permitir o cadastro de novos alunos no sistema.
 
 ### Fluxo Principal
 1. O recepcionista acessa a opção de cadastro de aluno.
-2. O sistema solicita dados pessoais, contato e endereço.
+2. O sistema solicita dados pessoais, contato e endereço. 
 3. O recepcionista seleciona o plano desejado.
 4. O sistema valida os dados informados.
 5. O sistema registra o aluno no banco de dados.
